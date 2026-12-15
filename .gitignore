@@ -1,0 +1,28 @@
+# Local study files, personal notes & copyrighted media (never commit)
+private_notes/
+books/
+audio/
+*.pdf
+*.epub
+*.mp3
+*.wav
+*.anki2
+*.apkg
+
+# Raw exports & secrets
+.env
+.env.*
+raw_data/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
