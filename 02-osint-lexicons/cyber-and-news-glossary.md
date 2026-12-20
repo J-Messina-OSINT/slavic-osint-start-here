@@ -32,7 +32,7 @@ Core stems and phrases encountered across public procurement notices, maritime/i
 
 ## 3. Useful Open-Source News & Telegram Triage Signals
 
-* **`опроверг` / `спростував` / `zdementował`** — *denied / refuted* (critical to avoid reversing the meaning of a headline during rapid scanning).
-* **`по данным источников` / `за даними джерел` / `według źródeł`** — *according to sources* (unattributed claim; downgrade Admiralty grade until corroborated).
-* **`подозреваемый` / `підозрюваний` / `podejrzany`** — *suspect* (distinguish from convicted/indicted).
-* **`связанная структура` / `підконтрольна компанія` / `spółka powiązana`** — *affiliated / proxy entity* (high-value phrase in corporate/sanctions investigations).
+* **`опроверг` / `спростував` / `zdementował`:** *denied / refuted* (critical to avoid reversing the meaning of a headline during rapid scanning).
+* **`по данным источников` / `за даними джерел` / `według źródeł`:** *according to sources* (unattributed claim; downgrade Admiralty grade until corroborated).
+* **`подозреваемый` / `підозрюваний` / `podejrzany`:** *suspect* (distinguish from convicted/indicted).
+* **`связанная структура` / `підконтрольна компанія` / `spółka powiązana`:** *affiliated / proxy entity* (high-value phrase in corporate/sanctions investigations).

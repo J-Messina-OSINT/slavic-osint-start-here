@@ -47,3 +47,5 @@ A single Russian or Ukrainian name can legitimately appear in Western registries
 2. **Watch European Corporate Filings:** Offshore registries in Cyprus, Germany, France, Austria, and Switzerland often preserve **German (`w` for `в`, `sch` for `ш`, `j` for `й/я/ю`)** or **French (`ou` for `у`, `tch` for `ч`, `ev`/`eff` for `ев`)** transcriptions from older visas or bank KYC forms.
 3. **Check Both `e` and `yo` for `ё`:** Surnames like `Ковалёв`, `Семёнов`, `Артём`, and `Королёв` appear as `Kovalev`/`Kovalyov`, `Semenov`/`Semyonov`, `Artem`/`Artyom`, and `Korolev`/`Korolyov`.
 4. **Serbian 1:1 Digraph Rule:** When converting Serbian Cyrillic to Latin, remember `љ ↔ lj`, `њ ↔ nj`, `џ ↔ dž`, `ђ ↔ đ` (often typed `dj`), and `ћ ↔ ć` (often stripped to `c`).
+
+*Automate these Cyrillic/Latin and transliteration pivots offline using [`scripts/slavic_name_expander.py`](../scripts/slavic_name_expander.py).*

@@ -25,6 +25,6 @@ OSINT and CTI analysts do not need native spoken fluency before a Slavic languag
 
 ## Phase 3: Active Primary-Source Immersion (Ongoing)
 
-* **Daily 20-Minute Triage Drill:** Pull two authentic open-source items—one regional news brief and one public corporate extract or procurement notice. Summarize the **Who / What / When / Where** in English *before* checking any dictionary or offline translator.
+* **Daily 20-Minute Triage Drill:** Pull two authentic open-source items: one regional news brief and one public corporate extract or procurement notice. Summarize the **Who / What / When / Where** in English *before* checking any dictionary or offline translator.
 * **Verify Ambiguous Slang & Idioms:** Underground cybercrime boards and military Telegram channels rely heavily on clipped jargon and irony. Log recurring terms in a local plaintext glossary with example sentences.
 * **OPSEC Hygiene for Study:** Keep personal language-study accounts, Anki decks, and Discord profiles completely separated from research personas. Never paste real investigation text into public forums or language-exchange servers to ask for translation help.

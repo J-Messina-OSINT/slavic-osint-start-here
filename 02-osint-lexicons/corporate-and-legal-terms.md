@@ -1,6 +1,6 @@
 # Slavic Corporate, Legal & Registry Lexicon
 
-Searching corporate registries by **numeric registration ID** beats name searches every time—it bypasses script drift, transliteration variance, and near-duplicate shell names.
+Searching corporate registries by **numeric registration ID** beats name searches every time; it bypasses script drift, transliteration variance, and near-duplicate shell names.
 
 ---
 
@@ -10,7 +10,7 @@ Searching corporate registries by **numeric registration ID** beats name searche
 | :--- | :--- | :---: | :--- | :--- |
 | **Russia** | **OGRN (`ОГРН`)** *(EGRUL)* | 13 *(OGRNIP: 15)* | **INN (`ИНН`)** (10 org / 12 indiv) + **KPP (`КПП`)** (9) | **OGRNIP (`ОГРНИП`)** in EGRIP for sole proprietors (`ИП`) |
 | **Ukraine** | **EDRPOU (`ЄДРПОУ`)** *(EDR / ЄДР)* | 8 | Same 8-digit EDRPOU *(RNOKPP 10-digit for individuals)* | Individual entrepreneurs (`ФОП`) registered in EDR |
-| **Poland** | **KRS** *(National Court Register)* | 10 *(zero-padded)* | **NIP** (10 digits; `PL` + NIP for EU VAT) + **REGON** (9 or 14) | Sole traders (`JDG`) are **not** in KRS—search **CEIDG** via NIP/REGON |
+| **Poland** | **KRS** *(National Court Register)* | 10 *(zero-padded)* | **NIP** (10 digits; `PL` + NIP for EU VAT) + **REGON** (9 or 14) | Sole traders (`JDG`) are **not** in KRS; search **CEIDG** via NIP/REGON |
 | **Czechia** | **IČO** *(ARES / Commercial Register)* | 8 *(zero-padded)* | **DIČ** (`CZ` + IČO for legal entities) | Sole traders (`OSVČ`) appear in ARES / Trade Register (`RŽP`) |
 | **Bulgaria** | **EIK (`ЕИК` / UIC)** *(Commercial Register)* | 9 *(13 for branches)* | `BG` + EIK if VAT-registered *(verify via EU VIES)* | Non-commercial entities/branches use separate **BULSTAT** register |
 | **Serbia** | **Matični broj (`МБ` / MB)** *(APR)* | 8 | **PIB (`ПИБ`)** (9 digits; APR search requires MB, not PIB) | Sole proprietors (`preduzetnik`) searched in separate APR tab |

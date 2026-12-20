@@ -23,7 +23,7 @@ Drop the last 1–2 inflectional characters when searching non-exact platforms o
 
 ## 2. Gendered Surname Pivots (Family & Co-Owner Mapping)
 
-Slavic surnames inflect by gender—searching only the masculine base misses spouses, sisters, and female co-founders holding nominee shares:
+Slavic surnames inflect by gender; searching only the masculine base misses spouses, sisters, and female co-founders holding nominee shares (automate standalone gendered surname pivots with [`scripts/slavic_name_expander.py`](../scripts/slavic_name_expander.py)):
 
 | Pattern | Masculine Base | Feminine Variant | Example Pair |
 | :--- | :--- | :--- | :--- |
@@ -44,7 +44,7 @@ Slavic surnames inflect by gender—searching only the masculine base misses spo
 | Engine | Strengths in Slavic OSINT | Key Notes |
 | :--- | :--- | :--- |
 | **Yandex** | Superior Russian morphology matching, `.ru`/`.by`/`.kz` indexing, and reverse image search for Eastern European locations/architecture. | Supports `site:`, `mime:pdf`, `title:`, and proximity operators (`/`). Automatically inflects Russian words unless prefixed with `!` (exact form). |
-| **Google** | Broadest global index, EU/West Slavic registries (`PL`, `CZ`, `BG`), `after:`/`before:` date filtering, and public `t.me/s/` indexing. | Less forgiving of Cyrillic declensions inside quotes—use explicit `OR` groups. |
+| **Google** | Broadest global index, EU/West Slavic registries (`PL`, `CZ`, `BG`), `after:`/`before:` date filtering, and public `t.me/s/` indexing. | Less forgiving of Cyrillic declensions inside quotes; use explicit `OR` groups. |
 | **Bing** | Useful secondary index for older corporate pages, `ip:` co-hosting pivots, and documents de-indexed elsewhere. | Pair with Wayback Machine CDX queries for removed procurement PDFs. |
 
 ---

@@ -1,6 +1,6 @@
 # Public Slavic Language & OSINT Resources Directory
 
-Curated, publicly accessible references, dictionaries, open-source repositories, and study communities. *(Community links and Discord invites rotate periodically—verify current rules and link destinations before joining.)*
+Curated, publicly accessible references, dictionaries, open-source repositories, and study communities. *(Community links and Discord invites rotate periodically; verify current rules and link destinations before joining.)*
 
 ---
 
@@ -10,9 +10,11 @@ Curated, publicly accessible references, dictionaries, open-source repositories,
 | :--- | :--- | :--- |
 | **Wiktionary (`en.wiktionary.org`)** | All Slavic languages | Full noun/verb declension tables (essential for generating case-variant search strings) and etymology/cognates. |
 | **Multitran (`multitran.com`)** | RU ↔ EN (plus PL/DE/FR) | Industry-specific technical, legal, financial, and maritime terminology that general dictionaries miss. |
-| **Slovník.cz / Internetová jazyková příručka** | Czech (`prirucka.ujc.cas.cz`) | Authoritative Czech Academy of Sciences declension tables and orthography rules. |
+| **Internetová jazyková příručka (`prirucka.ujc.cas.cz`)** | Czech | Authoritative Czech Academy of Sciences declension tables and orthography rules. |
+| **Slovník.cz (`slovnik.cz`)** | Czech ↔ EN / EU languages | Fast bilingual lookup for commercial, media, and everyday Czech terms. |
 | **SJP PWN (`sjp.pwn.pl`)** | Polish | Authoritative Polish dictionary and inflection reference for legal/formal terms. |
-| **SUM / Slovnyk.ua (`slovnyk.ua`)** | Ukrainian | Ukrainian definitions and full morphological declension tables. |
+| **Slovnyk.ua (`slovnyk.ua`)** | Ukrainian | Ukrainian definitions and full morphological declension tables. |
+| **SUM (`sum.in.ua`)** | Ukrainian | Academic multi-volume Dictionary of the Ukrainian Language for formal and historical usage. |
 | **Forvo (`forvo.com`)** | All Slavic languages | Native pronunciation clips for verifying spoken names in video/audio OSINT. |
 
 ---

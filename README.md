@@ -10,7 +10,7 @@
 
 ## Why Slavic Linguistic Tradecraft Matters in OSINT
 
-Machine translation catches surface meaning, but analysts routinely miss primary sources because of **script boundaries, transliteration drift, grammatical case endings, and gendered surnames**. A single person or company can appear across Russian, Ukrainian, Polish, Czech, Bulgarian, and Serbian registries under five different spellings—none of which show up in a naive English Google search.
+Machine translation catches surface meaning, but analysts routinely miss primary sources because of **script boundaries, transliteration drift, grammatical case endings, and gendered surnames**. A single person or company can appear across Russian, Ukrainian, Polish, Czech, Bulgarian, and Serbian registries under five different spellings, none of which show up in a naive English Google search.
 
 This repository equips analysts and self-learners to bridge that gap:
 
@@ -41,7 +41,12 @@ Generate multi-script and transliteration search variants for a Slavic name offl
 git clone https://github.com/J-Messina-OSINT/slavic-osint-start-here.git
 cd slavic-osint-start-here
 python scripts/slavic_name_expander.py "Алексей Ковалев"
+python scripts/slavic_name_expander.py "Łukasz Kowalski" --json
+python scripts/slavic_name_expander.py "Милош Петровић" --lang sr
+python scripts/slavic_name_expander.py "Георги Вълканов" --lang bg
 ```
+
+Supported `--lang` modes: `auto` (default), `ru`, `uk`, `pl`, `cs`, `bg`, and `sr`. Pass `--json` for structured output.
 
 ---
 

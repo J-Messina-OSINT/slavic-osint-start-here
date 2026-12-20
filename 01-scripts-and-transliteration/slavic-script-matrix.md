@@ -20,7 +20,7 @@ Slavic OSINT spans two primary writing systems (**Cyrillic** and **Latin**) plus
 ## 2. Script-Specific Traps in OSINT Collection
 
 * **Cyrillic/Latin Homoglyphs:** Lookalike letters (`А/A`, `В/B`, `Е/E`, `К/K`, `М/M`, `Н/H`, `О/O`, `Р/P`, `С/C`, `Т/T`, `Х/X`) break exact-match keyword searches and are deliberately mixed into phishing domains, Telegram handles, and sanctions-evasion aliases. Normalize Unicode before deduplicating.
-* **Ukrainian vs. Russian Name Drift:** Individuals born in Ukraine or operating across both spaces often have distinct Cyrillic spellings—e.g., Russian `Александр / Николай / Киев` vs. Ukrainian `Олександр / Микола / Київ`—producing completely different Latin transliterations (`Alexander` vs. `Oleksandr`, `Nikolay` vs. `Mykola`).
+* **Ukrainian vs. Russian Name Drift:** Individuals born in Ukraine or operating across both spaces often have distinct Cyrillic spellings (e.g., Russian `Александр / Николай / Киев` vs. Ukrainian `Олександр / Микола / Київ`), producing completely different Latin transliterations (`Alexander` vs. `Oleksandr`, `Nikolay` vs. `Mykola`).
 * **Diacritic Stripping in West/South Slavic:** Polish `ł` does **not** decompose via standard Unicode NFD stripping (`ł` stays `ł` unless explicitly mapped to `l`), and Serbian `đ` often degrades to either `d` or `dj` in flight manifests, SWIFT records, and corporate filings.
 * **Bulgarian `ъ` and `щ`:** Treating Bulgarian Cyrillic with a Russian transliterator corrupts surnames and place names (e.g., `България` → `Bulgaria` / `Balgariya`, not `B'lgariya`; `Щ` → `Sht`, not `Shch`).
 
