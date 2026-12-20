@@ -38,7 +38,7 @@ This repository equips analysts and self-learners to bridge that gap:
 Generate multi-script and transliteration search variants for a Slavic name offline:
 
 ```bash
-git clone [https://github.com/J-Messina-OSINT/slavic-osint-start-here.git](https://github.com/J-Messina-OSINT/slavic-osint-start-here.git)
+git clone https://github.com/J-Messina-OSINT/slavic-osint-start-here.git
 cd slavic-osint-start-here
 python scripts/slavic_name_expander.py "Алексей Ковалев"
 ```
